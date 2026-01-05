@@ -1,0 +1,7 @@
+{
+  "name": "AI Smart Contact Organizer",
+  "description": "A streamlined contact management tool that uses Gemini AI to extract contact details from raw text, email signatures, or screenshots and organizes them into a structured spreadsheet view.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
